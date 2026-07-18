@@ -1,0 +1,9 @@
+# No third-party dependencies required — the implementation uses only
+# the Python standard library (sqlite3, http.server) so it runs
+# out-of-the-box in any evaluation environment.
+#
+# Production upgrade path (see docs/LLD.md, section 9):
+#   fastapi
+#   uvicorn
+#   psycopg2-binary   # or asyncpg
+#   pydantic
