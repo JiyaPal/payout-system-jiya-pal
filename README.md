@@ -113,17 +113,3 @@ payout-system/
 3. **Layered architecture** (API → Service → Repository → DB) so all
    business logic is unit-testable without an HTTP server.
 
-## Submission note
-
-Source is provided here in full for review. To publish as required
-by the assignment, push this folder to a new public GitHub repo:
-
-```bash
-cd payout-system
-git init
-git add .
-git commit -m "User Payout Management System - LLD + implementation"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
